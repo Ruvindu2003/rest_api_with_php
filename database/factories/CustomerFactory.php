@@ -16,8 +16,19 @@ class CustomerFactory extends Factory
      */
     public function definition(): array
     {
+            $type = $this->faker->randomElement(['I','B']);
+            $name = $this->faker->name();
+            $email = $this->faker->unique()->safeEmail();
+            $address = $this->faker->address();
+            $phone = $this->faker->phoneNumber();
+            $postal_code = $this->faker->postcode();
         return [
-            //
+            'type' => $type,
+            'name' => $name,
+            'email' => $email,
+            'address' => $address,
+            'phone' => $phone,
+            'postal_code' => $postal_code,
         ];
     }
 }

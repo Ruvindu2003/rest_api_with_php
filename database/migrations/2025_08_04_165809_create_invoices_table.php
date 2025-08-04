@@ -17,6 +17,7 @@ return new class extends Migration
             $table->string('status');
             $table->integer ('billdate')->nullable();
             $table->integer('paydate')->nullable();
+            $table->decimal('amount', 10, 2);
             $table->timestamps();
         });
     }
