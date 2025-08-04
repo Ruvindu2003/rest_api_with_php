@@ -17,6 +17,7 @@ return new class extends Migration
             $table->string('email');
             $table->string('address')->nullable();
             $table->string('phone')->nullable();
+            $table->enum('type', ['I', 'B'])->default('I'); // 'I' for individual, 'B' for business
             $table->string('postal_code')->nullable();
 
             $table->timestamps();
